@@ -3,7 +3,7 @@
 `POST api/users`
 
 #Feeds 
-`GET /api/profile/feeds`
+* `GET /api/profile/feeds`
 * Gets all of the sources that a user has followed.
 
 `POST /api/profile/feeds`
