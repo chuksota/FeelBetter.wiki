@@ -2,7 +2,7 @@
 `GET api/users/:id`
 `POST api/users`
 
-#Feeds 
+# Feeds 
 `GET /api/profile/feeds`
   * Gets all of the sources that a user has followed.
 
