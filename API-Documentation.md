@@ -5,6 +5,7 @@
 #Feeds 
 `GET /api/profile/feeds`
 * Gets all of the sources that a user has followed.
+
 `POST /api/profile/feeds`
 * Allows the user to create new Feeds
 
