@@ -6,4 +6,5 @@ Table layout of database columns, requirements, and references. API routes that 
 ## [MVP Feature List](https://github.com/chuksota/FeelBetter/wiki/MVP-Feature-List)
 List of MVP features
 
-##
+## [Wire Frame and React Routes](https://github.com/chuksota/FeelBetter/wiki/Wireframe-and-React-Routes)
+Frontend routes that React will render specific components and content for each route.
