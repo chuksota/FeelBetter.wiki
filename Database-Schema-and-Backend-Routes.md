@@ -29,3 +29,7 @@
 # Sources
 `GET /api/sources/:id`
 * Allows the user to see all of the articles from a certain source.
+
+# Categories
+`GET /api/categories/:id`
+* Allows the user to see all of the articles from a specific category
