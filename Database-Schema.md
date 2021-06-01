@@ -1,1 +1,0 @@
-![](https://github.com/chuksota/FeelBetter/blob/main/images/FeelBetter.png)
